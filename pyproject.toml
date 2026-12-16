@@ -13,7 +13,7 @@ dependencies = [
     "langchain-core==1.6.3",
     "langchain-openai==1.6.2",
     "langchain-mcp-adapters==0.3.2",
-    "langgraph==1.2.12",
+    "langgraph==1.2.14",
 ]
 
 [dependency-groups]
